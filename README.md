@@ -3,4 +3,4 @@
 
 ↓おためし
 
-![Build with Gemini 4 Neon](https://img.shields.io/badge/Build_with-Gemini_4_Neon-blue)
+![Build with Gemini 4 Neon](https://img.shields.io/badge/Build_with-Gemini_4_Hidrogen-blue)
